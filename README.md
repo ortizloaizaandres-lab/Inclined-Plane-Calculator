@@ -30,7 +30,9 @@ How to Run:
 4. Run the following command:
 
 ```
-python main.py
+python Inclinate_Plane_(English_version).py 
+or
+python Plano_Inclinado_(Version_Espanol).py
 ```
 
 Author:
